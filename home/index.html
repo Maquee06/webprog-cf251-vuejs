@@ -12,46 +12,24 @@
 </head>
 <body>
 
-  <!-- Vue Section -->
-  <h1>Vue Example</h1>
-  <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+ <!-- Vue Section -->
   <div id="app">
-    {{ message }}
+    <h1>Vue Example</h1>
+    <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+    <div>
+      {{ message }}
+    </div>
+
+    <h1>Example 'v-for' to create images and text</h1>
+    <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
+    <div class="food-grid">
+      <figure v-for="x in manyFoods" :key="x.name">
+        <img :src="x.url" :alt="x.name">
+        <figcaption>{{ x.name }}</figcaption>
+      </figure>
+    </div>
   </div>
-
-  <h1>Example 'v-for' to create images and text</h1>
-<p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
-
-<div id="app">
-  <div>
-    <figure v-for="x in manyFoods">
-      <img v-bind:src="x.url">
-      <figcaption>{{ x.name }}</figcaption>
-    </figure>
-  </div>
-</div>
-
-<script>
-  const app = Vue.createApp({
-   data() {
-    return {
-      manyFoods: [
-        {name: 'Burrito', url: 'img_burrito.svg'},
-        {name: 'Salad', url: 'img_salad.svg'},
-        {name: 'Cake', url: 'img_cake.svg'},
-        {name: 'Soup', url: 'img_soup.svg'},
-        {name: 'Fish', url: 'img_fish.svg'},
-        {name: 'Pizza', url: 'img_pizza.svg'},
-        {name: 'Rice', url: 'img_rice.svg'}
-      ]
-    }
-   }
-  })
   
-  app.mount('#app')
-
-</script>
-
   <!-- Personal Profile Section -->
   <main class="card">
 
