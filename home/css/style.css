@@ -11,6 +11,31 @@
 * {
   box-sizing: border-box;
 }
+.food-grid {
+  border: solid black 1px;
+  width: 80%;
+  margin: 0 auto 2rem;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.food-grid figure {
+  width: 80px;
+  padding: 10px;
+  margin: 10px;
+  background-color: lightskyblue;
+  border-radius: 5px;
+}
+
+.food-grid figcaption {
+  text-align: center;
+}
+
+.food-grid img {
+  width: 100%;
+}
 
 body {
   margin: 0;
